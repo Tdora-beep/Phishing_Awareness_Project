@@ -1,0 +1,17 @@
+EMAIL SCENARIOS – PROJECT EVIDENCE
+
+Project: Phishing Awareness and Email Security Assessment System
+Activity: Development of fictional phishing-awareness email scenarios.
+
+Scenario 1: Unexpected account notification.
+Scenario 2: Delivery notification.
+Scenario 3: Shared document notification.
+
+Assessment criteria:
+- Sender identity and email address.
+- Unexpected or unusual requests.
+- Suspicious links or attachments.
+- Urgency and pressure tactics.
+- Appropriate safety response.
+
+Security note: All scenarios use fictional addresses and are for awareness education.

@@ -1,0 +1,37 @@
+PHISHING AWARENESS KNOWLEDGE ASSESSMENT
+
+Project: Phishing Awareness and Email Security Assessment System
+
+QUESTION 1: What should you do when an unexpected email requests account verification?
+A. Respond immediately
+B. Verify through the official website
+C. Share your password
+Correct answer: B
+
+QUESTION 2: Which may indicate a phishing email?
+A. Unfamiliar sender
+B. Unexpected request
+C. Unusual urgency
+D. All of the above
+Correct answer: D
+
+QUESTION 3: What should you do with an unexpected attachment?
+A. Open immediately
+B. Verify the sender first
+C. Forward it to friends
+Correct answer: B
+
+QUESTION 4: What does SPF help an organisation do?
+A. Authenticate authorised sending mail servers
+B. Encrypt files
+C. Remove viruses
+Correct answer: A
+
+QUESTION 5: What is the safest response to a suspicious email?
+A. Share personal information
+B. Click every link
+C. Report it through the appropriate channel
+Correct answer: C
+
+SCORING: 1 mark per correct answer. Maximum: 5 marks.
+NOTE: Educational assessment only. No passwords or sensitive personal information are collected.

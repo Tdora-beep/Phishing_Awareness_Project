@@ -1,0 +1,23 @@
+PHISHING AWARENESS ASSESSMENT – SAMPLE RESULTS
+
+Project: Phishing Awareness and Email Security Assessment System
+Purpose: Demonstrate how assessment results can be analysed.
+
+IMPORTANT: The following figures are illustrative examples, not actual participant results.
+
+Participant 1: 5/5
+Participant 2: 4/5
+Participant 3: 3/5
+Participant 4: 4/5
+Participant 5: 2/5
+
+TOTAL SCORE: 18/25
+AVERAGE SCORE: 3.6/5
+AVERAGE PERCENTAGE: 72%
+
+ANALYSIS:
+The sample demonstrates how scores can be used to assess understanding of phishing awareness.
+Lower scores may indicate areas where additional awareness education is needed.
+
+CONCLUSION:
+Regular awareness education and email security training can help improve users ability to recognise suspicious emails.

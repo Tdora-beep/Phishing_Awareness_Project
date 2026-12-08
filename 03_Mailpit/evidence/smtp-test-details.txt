@@ -1,0 +1,11 @@
+PROJECT: Phishing Awareness and Email Security Assessment System
+TOOL: Mailpit
+PURPOSE: Local email testing
+SMTP HOST: 127.0.0.1
+SMTP PORT: 1025
+WEB INTERFACE: http://127.0.0.1:8025
+EMAIL SENDER: security@example.test
+EMAIL RECIPIENT: student@example.test
+TEST SUBJECT: Mailpit Local Email Test
+RESULT: A local SMTP test email was previously accepted by Mailpit.
+SECURITY NOTE: Fictional email addresses and a local testing environment were used.

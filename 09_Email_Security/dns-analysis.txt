@@ -1,0 +1,19 @@
+DNS and SPF Analysis
+
+Objective
+
+To examine DNS mail records and understand the role of SPF in email security.
+
+MX Record Result
+
+The MX lookup returned 0 ., indicating that example.com explicitly has no mail service configured.
+
+SPF Record Result
+
+The TXT lookup returned v=spf1 -all.
+
+This SPF policy indicates that no mail servers are authorised to send email for the domain.
+
+Conclusion
+
+DNS records provide useful information for email security investigations. MX records identify mail-receiving configuration, while SPF records specify authorised sending servers.

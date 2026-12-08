@@ -1,0 +1,8 @@
+GOPHISH ASSESSMENT SUMMARY
+
+Project: Phishing Awareness and Email Security Assessment System
+Activity: Evaluation of GoPhish as an awareness simulation tool
+Purpose: Understand its role in authorised security-awareness testing.
+Security review: Administrative access must remain restricted.
+Privacy: Real passwords and sensitive personal information must not be collected.
+Limitation: This document records a tool assessment, not a completed GoPhish campaign.

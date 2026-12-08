@@ -1,0 +1,10 @@
+EMAIL SECURITY ASSESSMENT SUMMARY
+
+Project: Phishing Awareness and Email Security Assessment System
+Activity: DNS and email authentication assessment.
+Domain examined: example.com
+Tools used: dig
+Records examined: MX and TXT
+SPF finding: v=spf1 -all
+MX finding: Null MX record returned.
+Conclusion: DNS records provide useful information when assessing email configuration and domain-level email security.

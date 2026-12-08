@@ -1,0 +1,75 @@
+
+From: account-notice@example.test
+To: learner@example.test
+Subject: Review this unexpected account notice
+
+Message:
+
+Hello,
+
+A notification about your account has been generated. If you were not expecting this message, do not respond immediately. Verify the notification through the organisation's official website or application.
+
+Thank you.
+
+Warning Signs:
+
+The sender's identity has not been verified.
+
+The notification was unexpected.
+
+The message may create unnecessary concern.
+
+Recommended Safety Response:
+Verify the notification independently through the official website or application.
+
+Scenario 2: Delivery Notification
+
+From: delivery-update@example.test
+To: learner@example.test
+Subject: Unexpected delivery status update
+
+Message:
+
+Hello,
+
+There is an update concerning a delivery. If you recently placed an order, check the delivery status using your original order confirmation or the delivery company's official application.
+
+Thank you.
+
+Warning Signs:
+
+The message may be unexpected.
+
+The sender has not been verified.
+
+Delivery notifications can be used to trick people into sharing personal information.
+
+Recommended Safety Response:
+Check your order through the official delivery service. Do not share personal or payment information in response to an unexpected email.
+
+Scenario 3: Shared Document Notification
+
+From: document-share@example.test
+To: learner@example.test
+Subject: A document was shared with you
+
+Message:
+
+Hello,
+
+You have received a document-sharing notification. Before accessing any document, confirm that you recognise the sender and were expecting the file.
+
+Thank you.
+
+Warning Signs:
+
+The sender may be unfamiliar.
+
+The document was not expected.
+
+Unexpected attachments or links may be unsafe.
+
+Recommended Safety Response:
+Confirm the sender's identity through a separate trusted communication channel. Avoid opening unexpected attachments or links.
+
+General Lessons

@@ -1,0 +1,17 @@
+WIRESHARK SMTP ANALYSIS
+
+Project: Phishing Awareness and Email Security Assessment System
+Tool: Wireshark
+Interface: Loopback (lo)
+Protocol: TCP/SMTP
+SMTP Port: 1025
+Capture: local_smtp_traffic.pcapng
+Display filter: tcp.port == 1025
+
+Analysis objectives:
+1. Identify source and destination addresses.
+2. Examine TCP connection establishment.
+3. Identify SMTP communication.
+4. Observe server responses.
+
+Note: Complete the packet observations after inspecting the saved capture in Wireshark.

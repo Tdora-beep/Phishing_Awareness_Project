@@ -1,0 +1,39 @@
+PHISHING AWARENESS AND EMAIL SECURITY GUIDE
+
+Project: Phishing Awareness and Email Security Assessment System
+
+1. WHAT IS PHISHING?
+Phishing is a cyber threat in which attackers use deceptive messages to trick people into revealing information or taking unsafe actions.
+
+2. COMMON WARNING SIGNS
+- Unfamiliar or suspicious sender addresses.
+- Unexpected account or delivery notifications.
+- Unusual urgency or pressure.
+- Unexpected attachments or links.
+- Requests for passwords or personal information.
+- Spelling, grammar or formatting irregularities.
+
+3. HOW TO PROTECT YOURSELF
+- Verify unexpected messages independently.
+- Check the sender's email address carefully.
+- Avoid opening unexpected attachments.
+- Do not share passwords through email.
+- Use multi-factor authentication.
+- Keep software and security tools updated.
+
+4. EMAIL SECURITY
+SPF: Helps identify authorised mail servers.
+DKIM: Uses digital signatures to verify email integrity and domain association.
+DMARC: Provides domain owners with policies and reporting for SPF and DKIM authentication results.
+
+5. WHAT TO DO WITH A SUSPICIOUS EMAIL
+- Do not respond or provide sensitive information.
+- Avoid clicking suspicious links.
+- Report the message through the appropriate channel.
+- Contact the supposed sender using a trusted method.
+- Follow your organisation's security procedures.
+
+6. CONCLUSION
+Cybersecurity awareness and good email security practices help reduce the risks associated with phishing.
+
+END OF GUIDE

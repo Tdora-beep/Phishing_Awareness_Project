@@ -1,0 +1,74 @@
+DESIGN AND IMPLEMENTATION OF A PHISHING AWARENESS AND EMAIL SECURITY ASSESSMENT SYSTEM
+
+CHAPTER ONE: INTRODUCTION
+
+1.1 Background
+Phishing is a social engineering threat in which deceptive electronic communications are used to manipulate recipients into unsafe actions or disclosure of sensitive information.
+
+1.2 Aim and Objectives
+The aim of this project is to develop a phishing awareness and email security assessment system.
+
+Objectives:
+- Examine common phishing techniques.
+- Develop fictional phishing-awareness email scenarios.
+- Evaluate Mailpit for local email testing.
+- Examine DNS and email authentication records.
+- Analyse local SMTP traffic using Wireshark.
+- Develop an educational awareness assessment.
+- Provide recommendations for safer email practices.
+
+CHAPTER TWO: TOOLS AND METHODOLOGY
+
+Tools used:
+- Kali Linux
+- Mailpit
+- GoPhish assessment documentation
+- swaks
+- Wireshark
+- dig
+
+The project used a local email-testing environment and fictional email addresses.
+
+CHAPTER THREE: IMPLEMENTATION
+
+Mailpit was used for local SMTP email testing. A test email was successfully accepted by the local SMTP server.
+
+Three fictional email scenarios were developed covering account notifications, delivery notifications and shared document notifications.
+
+A five-question phishing awareness assessment was prepared.
+
+DNS MX and TXT records for example.com were examined using dig.
+
+A local SMTP packet capture was saved for examination using Wireshark.
+
+CHAPTER FOUR: RESULTS AND DISCUSSION
+
+The local SMTP test demonstrated successful acceptance of a test email by Mailpit.
+
+DNS lookups demonstrated how MX and TXT records can be examined. The example.com MX lookup returned a Null MX record, while its SPF record indicated that no sending hosts were authorised.
+
+An SMTP packet capture was saved for Wireshark analysis. Detailed packet observations remain to be completed.
+
+The awareness questionnaire was prepared but participant testing has not yet been established.
+
+Illustrative assessment scores were documented separately and must not be interpreted as actual participant findings.
+
+GoPhish was assessed conceptually. No completed GoPhish campaign is claimed.
+
+CHAPTER FIVE: CONCLUSION AND RECOMMENDATIONS
+
+The project demonstrates practical approaches to local email testing, DNS examination and phishing awareness education.
+
+Recommendations:
+- Provide regular phishing awareness education.
+- Verify unexpected email requests independently.
+- Avoid opening suspicious attachments.
+- Implement SPF, DKIM and DMARC appropriately.
+- Use multi-factor authentication.
+- Report suspicious emails through appropriate channels.
+
+PROJECT LIMITATIONS
+The awareness assessment has not been verified with actual participants. GoPhish was assessed but no campaign was conducted. Wireshark packet-level analysis remains to be completed.
+
+FINAL CONCLUSION
+The project provides an educational foundation for understanding phishing threats and improving email security awareness.

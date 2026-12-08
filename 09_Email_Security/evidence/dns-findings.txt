@@ -1,0 +1,28 @@
+DNS AND EMAIL SECURITY FINDINGS
+
+Domain: example.com
+
+1. MX RECORD
+Observed result:
+example.com. 300 IN MX 0 .
+
+Interpretation:
+The lookup returned an MX record with preference 0 and target ".".
+This is a Null MX record, indicating that the domain does not accept email.
+
+2. TXT RECORD
+Observed SPF record:
+v=spf1 -all
+
+Interpretation:
+The SPF policy indicates that no sending hosts are authorised to send email for this domain.
+
+3. OTHER TXT RECORD
+A verification-style TXT value was also returned:
+_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9
+
+CONCLUSION:
+The DNS lookups demonstrate how MX and TXT records can be examined when assessing email-related DNS configuration.
+
+NOTE:
+These findings describe example.com and should not be presented as the configuration of another organisation.

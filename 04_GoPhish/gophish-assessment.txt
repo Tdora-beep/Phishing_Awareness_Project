@@ -1,0 +1,12 @@
+GOPHISH TOOL ASSESSMENT
+
+Project: Phishing Awareness and Email Security Assessment System
+
+Purpose:
+GoPhish is an open-source framework designed for authorised phishing-awareness simulations.
+
+Security considerations:
+The original GoPhish project is in maintenance mode.
+Its administrative interface should not be exposed to public networks.
+Testing must be authorised and use fictional test accounts.
+Real passwords and sensitive information must not be collected.

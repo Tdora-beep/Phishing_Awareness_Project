@@ -1,0 +1,17 @@
+DNS AND EMAIL SECURITY TESTING
+
+Project: Phishing Awareness and Email Security Assessment System
+
+Domain tested: example.com
+
+Commands performed:
+
+1. MX record lookup:
+dig example.com MX
+
+2. TXT record lookup:
+dig example.com TXT
+
+Purpose:
+To examine publicly available DNS records associated with email configuration.
+
